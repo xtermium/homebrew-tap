@@ -6,7 +6,7 @@ cask "xtermium@nightly" do
   # version is the build time from the release's name. bump.yml keeps both current.
   url "https://github.com/xtermium/xtermium/releases/download/nightly/xtermium_nightly_universal.dmg"
   name "xtermium Nightly"
-  desc "Terminal and session manager with web/file browsers and AI (nightly build)"
+  desc "Terminal and session manager for humans and agents (nightly build)"
   homepage "https://xtermium.com/"
 
   livecheck do

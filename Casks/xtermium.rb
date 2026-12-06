@@ -4,7 +4,7 @@ cask "xtermium" do
 
   url "https://github.com/xtermium/xtermium/releases/download/v#{version}/xtermium_#{version}_universal.dmg"
   name "xtermium"
-  desc "Terminal and session manager with web/file browsers and AI"
+  desc "Terminal and session manager for humans and agents"
   homepage "https://xtermium.com/"
 
   livecheck do

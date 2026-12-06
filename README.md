@@ -1,6 +1,6 @@
 # xtermium for Homebrew
 
-A [Homebrew](https://brew.sh) tap for [xtermium](https://xtermium.com), the terminal with a session manager, on macOS (one app for Apple silicon and Intel).
+A [Homebrew](https://brew.sh) tap for [xtermium](https://xtermium.com), the terminal and session manager for humans and agents, on macOS (one app for Apple silicon and Intel).
 
 ```sh
 brew tap xtermium/tap
