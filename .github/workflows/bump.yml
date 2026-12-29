@@ -30,6 +30,8 @@ jobs:
             sha=$(jq -r --arg n "$4" '.assets[] | select(.name == $n) | .digest // empty' <<<"$3" | sed -n 's/^sha256://p')
             if [ -z "$2" ] || [ -z "$sha" ]; then echo "$1: not published yet"; return; fi
             grep -q "^  version \"$2\"$" "$1" && return
+            # A nightly published while GitHub had no Mac free keeps the .dmg it had: no new version for it.
+            grep -q "^  sha256 \"$sha\"$" "$1" && return
             sed -i -e "s/^  version \".*\"$/  version \"$2\"/" -e "s/^  sha256 \".*\"$/  sha256 \"$sha\"/" "$1"
             echo "$1: $2"
           }
