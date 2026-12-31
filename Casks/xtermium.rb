@@ -1,6 +1,6 @@
 cask "xtermium" do
-  version "0.11.0"
-  sha256 "993811ddb1030e181bb9ffba21896b0def74705e9481dd23fbfd6ab610e5e8b4"
+  version "0.12.0"
+  sha256 "ce4b9277e78a5872c42a9d321d6a5336acdc5b1b03d1764afc73a86e4e3898a6"
 
   url "https://github.com/xtermium/xtermium/releases/download/v#{version}/xtermium_#{version}_universal.dmg"
   name "xtermium"
