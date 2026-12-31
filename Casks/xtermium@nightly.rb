@@ -1,6 +1,6 @@
 cask "xtermium@nightly" do
-  version "20261231.025726"
-  sha256 "1ce1fd5e9e3d4f27da928a97c8f6c4dc97a9a939590f2c4898003a409b8b28c3"
+  version "20261231.142432"
+  sha256 "90db028f5fef054666e92b0731484e20b888bf0b3c794ed8c981f18996d05989"
 
   # One rolling pre-release: the file is replaced under this URL by each nightly build, and the
   # version is the build time from the release's name. bump.yml keeps both current.
